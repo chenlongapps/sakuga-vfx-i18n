@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/chenlongapps/sakuga-vfx-i18n/main/tabs/tabs.js
